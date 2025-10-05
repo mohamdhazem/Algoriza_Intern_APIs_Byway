@@ -1,0 +1,17 @@
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Service.deps.json
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Service.dll
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Service.pdb
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Core.dll
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Repository.dll
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Core.pdb
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\bin\Debug\net8.0\ByWay.Repository.pdb
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.csproj.AssemblyReference.cache
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.AssemblyInfoInputs.cache
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.AssemblyInfo.cs
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.csproj.CoreCompileInputs.cache
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Se.E0D37FB6.Up2Date
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.dll
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\refint\ByWay.Service.dll
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ByWay.Service.pdb
+D:\Algoriza_Internship\Final_Project\LMS_API\ByWay.Service\obj\Debug\net8.0\ref\ByWay.Service.dll

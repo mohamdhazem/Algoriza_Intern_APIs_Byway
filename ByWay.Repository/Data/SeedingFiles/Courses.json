@@ -1,0 +1,363 @@
+[
+    {
+        "Name": "Fullstack Web Development Bootcamp",
+        "ImageUrl": "courses/fullstack1.jpg",
+        "Level": 2,
+        "Cost": 300.00,
+        "TotalHours": 120,
+        "Rate": 4.8,
+        "Certification": "Yes",
+        "Description": "Master frontend and backend development with real-world projects.",
+        "InstructorId": 4,
+        "CategoryId": 1,
+        "Contents": [
+            {
+                "Name": "Intro to Fullstack",
+                "LecturesNumber": 10,
+                "Time": "20:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "MERN Stack Development",
+        "ImageUrl": "courses/fullstack2.jpg",
+        "Level": 2,
+        "Cost": 280.00,
+        "TotalHours": 110,
+        "Rate": 4.6,
+        "Certification": "Yes",
+        "Description": "Learn MongoDB, Express, React, and Node.js to build complete apps.",
+        "InstructorId": 20,
+        "CategoryId": 1,
+        "Contents": [
+            {
+                "Name": "MERN Basics",
+                "LecturesNumber": 8,
+                "Time": "18:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "ASP.NET Core Fullstack Development",
+        "ImageUrl": "courses/fullstack3.jpg",
+        "Level": 1,
+        "Cost": 250.00,
+        "TotalHours": 100,
+        "Rate": 4.5,
+        "Certification": "Yes",
+        "Description": "Combine .NET backend with modern frontend frameworks.",
+        "InstructorId": 5,
+        "CategoryId": 1,
+        "Contents": [
+            {
+                "Name": "ASP.NET Fullstack Intro",
+                "LecturesNumber": 9,
+                "Time": "15:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Frontend Development with React",
+        "ImageUrl": "courses/frontend1.jpg",
+        "Level": 1,
+        "Cost": 180.00,
+        "TotalHours": 80,
+        "Rate": 4.7,
+        "Certification": "Yes",
+        "Description": "Learn modern frontend development using React.js and hooks.",
+        "InstructorId": 4,
+        "CategoryId": 2,
+        "Contents": [
+            {
+                "Name": "React Basics",
+                "LecturesNumber": 7,
+                "Time": "12:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Angular for Beginners",
+        "ImageUrl": "courses/frontend2.jpg",
+        "Level": 0,
+        "Cost": 150.00,
+        "TotalHours": 70,
+        "Rate": 4.4,
+        "Certification": "Yes",
+        "Description": "Build structured web applications using Angular.",
+        "InstructorId": 5,
+        "CategoryId": 2,
+        "Contents": [
+            {
+                "Name": "Angular Basics",
+                "LecturesNumber": 6,
+                "Time": "10:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Vue.js Complete Guide",
+        "ImageUrl": "courses/frontend3.jpg",
+        "Level": 1,
+        "Cost": 170.00,
+        "TotalHours": 75,
+        "Rate": 4.5,
+        "Certification": "Yes",
+        "Description": "Develop modern web apps with Vue.js framework.",
+        "InstructorId": 6,
+        "CategoryId": 2,
+        "Contents": [
+            {
+                "Name": "Vue Fundamentals",
+                "LecturesNumber": 5,
+                "Time": "09:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Advanced CSS and Tailwind",
+        "ImageUrl": "courses/frontend4.jpg",
+        "Level": 2,
+        "Cost": 130.00,
+        "TotalHours": 60,
+        "Rate": 4.6,
+        "Certification": "Yes",
+        "Description": "Master responsive layouts and modern CSS with Tailwind.",
+        "InstructorId": 7,
+        "CategoryId": 2,
+        "Contents": [
+            {
+                "Name": "Tailwind Basics",
+                "LecturesNumber": 6,
+                "Time": "08:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "JavaScript Fundamentals",
+        "ImageUrl": "courses/frontend5.jpg",
+        "Level": 0,
+        "Cost": 120.00,
+        "TotalHours": 50,
+        "Rate": 4.3,
+        "Certification": "Yes",
+        "Description": "Understand the basics of JavaScript for web development.",
+        "InstructorId": 8,
+        "CategoryId": 2,
+        "Contents": [
+            {
+                "Name": "JS Basics",
+                "LecturesNumber": 4,
+                "Time": "06:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Backend with Node.js",
+        "ImageUrl": "courses/backend1.jpg",
+        "Level": 1,
+        "Cost": 200.00,
+        "TotalHours": 90,
+        "Rate": 4.6,
+        "Certification": "Yes",
+        "Description": "Develop fast and scalable backend APIs using Node.js.",
+        "InstructorId": 9,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "Node API Basics",
+                "LecturesNumber": 8,
+                "Time": "14:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "ASP.NET Core Web API",
+        "ImageUrl": "courses/backend2.jpg",
+        "Level": 2,
+        "Cost": 220.00,
+        "TotalHours": 100,
+        "Rate": 4.7,
+        "Certification": "Yes",
+        "Description": "Build scalable backend APIs with .NET Core and EF Core.",
+        "InstructorId": 10,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "Web API Basics",
+                "LecturesNumber": 9,
+                "Time": "16:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Django Backend Development",
+        "ImageUrl": "courses/backend3.jpg",
+        "Level": 1,
+        "Cost": 180.00,
+        "TotalHours": 85,
+        "Rate": 4.5,
+        "Certification": "Yes",
+        "Description": "Create powerful backends with Python Django framework.",
+        "InstructorId": 11,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "Django Basics",
+                "LecturesNumber": 7,
+                "Time": "13:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Database Design & SQL",
+        "ImageUrl": "courses/backend4.jpg",
+        "Level": 0,
+        "Cost": 140.00,
+        "TotalHours": 65,
+        "Rate": 4.2,
+        "Certification": "Yes",
+        "Description": "Learn relational database design and SQL queries.",
+        "InstructorId": 12,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "SQL Basics",
+                "LecturesNumber": 5,
+                "Time": "07:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Microservices with .NET",
+        "ImageUrl": "courses/backend5.jpg",
+        "Level": 2,
+        "Cost": 250.00,
+        "TotalHours": 110,
+        "Rate": 4.8,
+        "Certification": "Yes",
+        "Description": "Architect microservices using .NET and Docker.",
+        "InstructorId": 13,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "Microservices Intro",
+                "LecturesNumber": 6,
+                "Time": "12:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "REST API with Spring Boot",
+        "ImageUrl": "courses/backend6.jpg",
+        "Level": 1,
+        "Cost": 190.00,
+        "TotalHours": 95,
+        "Rate": 4.4,
+        "Certification": "Yes",
+        "Description": "Develop RESTful APIs with Java Spring Boot framework.",
+        "InstructorId": 14,
+        "CategoryId": 3,
+        "Contents": [
+            {
+                "Name": "Spring Boot Basics",
+                "LecturesNumber": 7,
+                "Time": "11:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "UI/UX Design Principles",
+        "ImageUrl": "courses/uiux1.jpg",
+        "Level": 0,
+        "Cost": 120.00,
+        "TotalHours": 60,
+        "Rate": 4.3,
+        "Certification": "Yes",
+        "Description": "Understand the fundamentals of design thinking and user experience.",
+        "InstructorId": 15,
+        "CategoryId": 4,
+        "Contents": [
+            {
+                "Name": "Design Basics",
+                "LecturesNumber": 5,
+                "Time": "08:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Figma for Beginners",
+        "ImageUrl": "courses/uiux2.jpg",
+        "Level": 0,
+        "Cost": 100.00,
+        "TotalHours": 40,
+        "Rate": 4.4,
+        "Certification": "Yes",
+        "Description": "Learn to design user interfaces using Figma.",
+        "InstructorId": 16,
+        "CategoryId": 4,
+        "Contents": [
+            {
+                "Name": "Figma Basics",
+                "LecturesNumber": 4,
+                "Time": "05:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Advanced UI Prototyping",
+        "ImageUrl": "courses/uiux3.jpg",
+        "Level": 2,
+        "Cost": 150.00,
+        "TotalHours": 70,
+        "Rate": 4.6,
+        "Certification": "Yes",
+        "Description": "Create interactive prototypes and advanced UI flows.",
+        "InstructorId": 17,
+        "CategoryId": 4,
+        "Contents": [
+            {
+                "Name": "Prototyping Basics",
+                "LecturesNumber": 6,
+                "Time": "09:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Mobile App UI/UX",
+        "ImageUrl": "courses/uiux4.jpg",
+        "Level": 1,
+        "Cost": 130.00,
+        "TotalHours": 55,
+        "Rate": 4.5,
+        "Certification": "Yes",
+        "Description": "Design mobile-friendly apps with a focus on UX.",
+        "InstructorId": 18,
+        "CategoryId": 4,
+        "Contents": [
+            {
+                "Name": "Mobile UX Basics",
+                "LecturesNumber": 5,
+                "Time": "07:00:00"
+            }
+        ]
+    },
+    {
+        "Name": "Adobe XD UI Design",
+        "ImageUrl": "courses/uiux5.jpg",
+        "Level": 1,
+        "Cost": 140.00,
+        "TotalHours": 65,
+        "Rate": 4.4,
+        "Certification": "Yes",
+        "Description": "Design and prototype UI using Adobe XD.",
+        "InstructorId": 19,
+        "CategoryId": 4,
+        "Contents": [
+            {
+                "Name": "Adobe XD Basics",
+                "LecturesNumber": 5,
+                "Time": "07:00:00"
+            }
+        ]
+    }
+]

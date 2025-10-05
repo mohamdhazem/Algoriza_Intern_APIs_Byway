@@ -1,0 +1,142 @@
+[
+    {
+        "Name": "Ahmed Hassan",
+        "Rate": 4.8,
+        "JobTitle": 1,
+        "Description": "Expert in .NET and backend development with 10 years of teaching experience.",
+        "ImageUrl": "instructors/ahmed.png"
+    },
+    {
+        "Name": "Mona Youssef",
+        "Rate": 4.5,
+        "JobTitle": 2,
+        "Description": "UI/UX designer with a passion for teaching design principles.",
+        "ImageUrl": "instructors/mona.png"
+    },
+    {
+        "Name": "Omar Khaled",
+        "Rate": 4.7,
+        "JobTitle": 3,
+        "Description": "Fullstack developer specialized in Angular and .NET Core.",
+        "ImageUrl": "instructors/omar.png"
+    },
+    {
+        "Name": "Sara Ali",
+        "Rate": 4.4,
+        "JobTitle": 2,
+        "Description": "Frontend developer with deep knowledge of React and CSS.",
+        "ImageUrl": "instructors/sara.png"
+    },
+    {
+        "Name": "Hany Ibrahim",
+        "Rate": 4.9,
+        "JobTitle": 1,
+        "Description": "Senior backend engineer with expertise in databases and APIs.",
+        "ImageUrl": "instructors/hany.png"
+    },
+    {
+        "Name": "Fatma Mahmoud",
+        "Rate": 4.6,
+        "JobTitle": 2,
+        "Description": "UI designer and CSS expert with 5 years of training experience.",
+        "ImageUrl": "instructors/fatma.png"
+    },
+    {
+        "Name": "Mohamed Said",
+        "Rate": 4.7,
+        "JobTitle": 3,
+        "Description": "Software architect focusing on cloud-native solutions.",
+        "ImageUrl": "instructors/mohamed.png"
+    },
+    {
+        "Name": "Nourhan Tarek",
+        "Rate": 4.3,
+        "JobTitle": 2,
+        "Description": "Creative frontend engineer specializing in responsive design.",
+        "ImageUrl": "instructors/nourhan.png"
+    },
+    {
+        "Name": "Youssef Adel",
+        "Rate": 4.8,
+        "JobTitle": 1,
+        "Description": "Database administrator and backend trainer with 8 years’ experience.",
+        "ImageUrl": "instructors/youssef.png"
+    },
+    {
+        "Name": "Laila Mostafa",
+        "Rate": 4.5,
+        "JobTitle": 2,
+        "Description": "Frontend mentor with expertise in Vue and modern JavaScript.",
+        "ImageUrl": "instructors/laila.png"
+    },
+    {
+        "Name": "Karim Magdy",
+        "Rate": 4.7,
+        "JobTitle": 3,
+        "Description": "Fullstack developer passionate about DevOps and CI/CD.",
+        "ImageUrl": "instructors/karim.png"
+    },
+    {
+        "Name": "Reem Ahmed",
+        "Rate": 4.4,
+        "JobTitle": 2,
+        "Description": "UI/UX mentor focused on accessibility and usability.",
+        "ImageUrl": "instructors/reem.png"
+    },
+    {
+        "Name": "Tamer Fathy",
+        "Rate": 4.6,
+        "JobTitle": 1,
+        "Description": "Backend engineer with a love for teaching SQL and APIs.",
+        "ImageUrl": "instructors/tamer.png"
+    },
+    {
+        "Name": "Heba Samir",
+        "Rate": 4.2,
+        "JobTitle": 2,
+        "Description": "Creative designer experienced in Figma and Adobe XD.",
+        "ImageUrl": "instructors/heba.png"
+    },
+    {
+        "Name": "Mostafa Nabil",
+        "Rate": 4.9,
+        "JobTitle": 3,
+        "Description": "Senior fullstack engineer with extensive experience in enterprise apps.",
+        "ImageUrl": "instructors/mostafa.png"
+    },
+    {
+        "Name": "Nadia Rashed",
+        "Rate": 4.3,
+        "JobTitle": 2,
+        "Description": "Frontend developer specializing in JavaScript frameworks.",
+        "ImageUrl": "instructors/nadia.png"
+    },
+    {
+        "Name": "Hossam Reda",
+        "Rate": 4.6,
+        "JobTitle": 1,
+        "Description": "Backend trainer with a focus on APIs and .NET performance tuning.",
+        "ImageUrl": "instructors/hossam.png"
+    },
+    {
+        "Name": "Marwa Gamal",
+        "Rate": 4.5,
+        "JobTitle": 2,
+        "Description": "UX researcher and designer helping students master design thinking.",
+        "ImageUrl": "instructors/marwa.png"
+    },
+    {
+        "Name": "Ibrahim Lotfy",
+        "Rate": 4.7,
+        "JobTitle": 3,
+        "Description": "Fullstack instructor covering MERN stack technologies.",
+        "ImageUrl": "instructors/ibrahim.png"
+    },
+    {
+        "Name": "Aya Mohamed",
+        "Rate": 4.4,
+        "JobTitle": 2,
+        "Description": "Frontend mentor focusing on responsive and mobile-first designs.",
+        "ImageUrl": "instructors/aya.png"
+    }
+]

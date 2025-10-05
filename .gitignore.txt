@@ -1,0 +1,25 @@
+# Ignore build directories (all projects)
+bin/
+obj/
+
+ByWay/bin/
+ByWay/obj/
+
+ByWay.Core/bin/
+ByWay.Core/obj/
+
+ByWay.Repository/bin/
+ByWay.Repository/obj/
+
+ByWay.Service/bin/
+ByWay.Service/obj/
+
+
+# Ignore user-specific project files
+*.csproj.user
+
+# Ignore publish profiles
+**/Properties/PublishProfiles/
+
+# Ignore Visual Studio files
+ByWay/.vs/

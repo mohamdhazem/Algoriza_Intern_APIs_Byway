@@ -1,0 +1,18 @@
+[
+    {
+        "Name": "Fullstack",
+        "ImageUrl": "Categories/fullstack.svg"
+    },
+    {
+        "Name": "Frontend",
+        "ImageUrl": "Categories/frontend.svg"
+    },
+    {
+        "Name": "Backend",
+        "ImageUrl": "Categories/backend.svg"
+    },
+    {
+        "Name": "UI/UX Design",
+        "ImageUrl": "Categories/uiux.svg"
+    }
+]
