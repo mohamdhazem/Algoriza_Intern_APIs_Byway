@@ -42,6 +42,43 @@ namespace ByWay.APIs.Controllers
             _emailService = emailService;
         }
 
+        //[HttpPost("AdminRegister")]
+        //public async Task<ActionResult<AdminToReturnDto>> AdminRegister(AdminRegisterDto registerDto)
+        //{
+        //    if (registerDto == null)
+        //        return NotFound(new ApiResponse(StatusCodes.Status404NotFound));
+
+        //    var userEmailIsExist = await _userManager.FindByEmailAsync(registerDto.Email);
+        //    if (userEmailIsExist != null)
+        //        return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest, "Email is already Exist"));
+
+        //    AppUser user = new AppUser
+        //    {
+        //        Email = registerDto.Email,
+        //        UserName = registerDto.Email.Split("@")[0]
+        //    };
+
+        //    var result = await _userManager.CreateAsync(user, registerDto.Password);
+        //    if (result.Succeeded == false)
+        //        return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest));
+
+        //    if (!await _roleManager.RoleExistsAsync(RolesConstants.Admin))
+        //    {
+        //        await _roleManager.CreateAsync(new IdentityRole(RolesConstants.Admin));
+        //    }
+
+        //    var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.Admin);
+        //    if (roleResult.Succeeded == false)
+        //        return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest));
+
+        //    string token = await _authenticationService.GenerateToken(user);
+
+        //    return new AdminToReturnDto
+        //    {
+        //        Token = token
+        //    };
+        //}
+
         [HttpPost("AdminLogin")]
         public async Task<ActionResult<AdminToReturnDto>> AdminLogin(LoginDto adminLoginDto)
         {

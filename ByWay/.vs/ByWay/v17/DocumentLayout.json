@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\byway.apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:byway.apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\dtos\\accountdtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:dtos\\accountdtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\extensions\\appcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:extensions\\appcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,30 +46,14 @@
       "AbsoluteMoniker": "D:0:0:{CF1D6050-124E-4A5E-95A7-4BB7D7E1E223}|..\\ByWay.Repository\\ByWay.Repository.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway.repository\\data\\appcontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{CF1D6050-124E-4A5E-95A7-4BB7D7E1E223}|..\\ByWay.Repository\\ByWay.Repository.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway.repository\\data\\seedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{41DD1A67-A7BE-49FC-A130-6622E58641ED}|..\\ByWay.Service\\ByWay.Service.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway.service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\extensions\\appcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:extensions\\appcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\extensions\\appauthextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:extensions\\appauthextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\dtos\\accountdtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|solutionrelative:dtos\\accountdtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C82E599C-5C00-4F49-8FE2-4B73514E4031}|ByWay.APIs.csproj|d:\\algoriza_internship\\final_project\\byway_apis\\byway\\dtos\\coursedtos\\contentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -136,61 +140,110 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "DocumentIndex": 0,
+              "Title": "ByWay.APIs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\ByWay.APIs.csproj",
+              "RelativeDocumentMoniker": "ByWay.APIs.csproj",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\ByWay.APIs.csproj",
+              "RelativeToolTip": "ByWay.APIs.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T18:04:42.445Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T18:57:14.366Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ContentDto.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\CourseDtos\\ContentDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\CourseDtos\\ContentDto.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\CourseDtos\\ContentDto.cs",
-              "RelativeToolTip": "DTOs\\CourseDtos\\ContentDto.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T16:43:23.383Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-10-06T04:54:27.445Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-06T05:11:28.293Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "Controllers\\InstructorController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:05:41.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwFEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:16:32.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppContextExtension.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Extensions\\AppContextExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\AppContextExtension.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Extensions\\AppContextExtension.cs",
+              "RelativeToolTip": "Extensions\\AppContextExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T05:11:40.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminRegisterDto.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\AccountDtos\\AdminRegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AccountDtos\\AdminRegisterDto.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\AccountDtos\\AdminRegisterDto.cs",
+              "RelativeToolTip": "DTOs\\AccountDtos\\AdminRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T17:36:17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CourseController.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Controllers\\CourseController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:05:15.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "AppContextSeed.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Data\\AppContextSeed.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Data\\AppContextSeed.cs",
@@ -202,33 +255,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CourseController.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CourseController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CourseController.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CourseController.cs",
-              "RelativeToolTip": "Controllers\\CourseController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAQwJEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "ContentDto.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\CourseDtos\\ContentDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CourseDtos\\ContentDto.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\CourseDtos\\ContentDto.cs",
+              "RelativeToolTip": "DTOs\\CourseDtos\\ContentDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T06:05:15.006Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T16:43:23.383Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "InstructorController.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\InstructorController.cs",
-              "RelativeDocumentMoniker": "Controllers\\InstructorController.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\InstructorController.cs",
-              "RelativeToolTip": "Controllers\\InstructorController.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAowF0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T06:05:41.596Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T18:04:42.445Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "SeedRoles.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Data\\SeedRoles.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Data\\SeedRoles.cs",
@@ -240,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "CartController.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "Controllers\\CartController.cs",
@@ -248,24 +299,11 @@
               "RelativeToolTip": "Controllers\\CartController.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAAAgwC8AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T06:05:59.356Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-06T06:05:59.356Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "Controllers\\AccountController.cs",
-              "ViewState": "AgIAAKIAAAAAAAAAAAAcwEIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T06:16:32.469Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "AuthService.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Service\\AuthService.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Service\\AuthService.cs",
@@ -277,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "AppAuthExtension.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Extensions\\AppAuthExtension.cs",
               "RelativeDocumentMoniker": "Extensions\\AppAuthExtension.cs",
@@ -289,19 +327,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AppContextExtension.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Extensions\\AppContextExtension.cs",
-              "RelativeDocumentMoniker": "Extensions\\AppContextExtension.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\Extensions\\AppContextExtension.cs",
-              "RelativeToolTip": "Extensions\\AppContextExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T05:11:40.622Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "20251008164354_time.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Migrations\\20251008164354_time.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Migrations\\20251008164354_time.cs",
@@ -313,19 +339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AdminRegisterDto.cs",
-              "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\AccountDtos\\AdminRegisterDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\AccountDtos\\AdminRegisterDto.cs",
-              "ToolTip": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\DTOs\\AccountDtos\\AdminRegisterDto.cs",
-              "RelativeToolTip": "DTOs\\AccountDtos\\AdminRegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T17:36:17Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Content.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Core\\Entities\\Content.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Core\\Entities\\Content.cs",
@@ -337,7 +351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Courses.json",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Data\\SeedingFiles\\Courses.json",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Data\\SeedingFiles\\Courses.json",
@@ -349,7 +363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "UploadImageService.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Service\\UploadImageService.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Service\\UploadImageService.cs",
@@ -361,7 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "ApplicationContext.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Data\\ApplicationContext.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Data\\ApplicationContext.cs",
@@ -373,7 +387,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\GenericRepository.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\GenericRepository.cs",
@@ -385,7 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "CoursesCountSpecification.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Core\\Specifications\\CourseSpecifications\\CoursesCountSpecification.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Core\\Specifications\\CourseSpecifications\\CoursesCountSpecification.cs",
@@ -397,7 +411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "cc383a72-6330-4253-a1b5-a5206c129fd3.png - PNG [683x429, 32 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
@@ -409,7 +423,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png - PNG [369x136, 8 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
@@ -421,7 +435,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "Instructors.json",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\Data\\SeedingFiles\\Instructors.json",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\Data\\SeedingFiles\\Instructors.json",
@@ -433,7 +447,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "heba.png - PNG [800x850, 32 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\heba.png",
               "RelativeDocumentMoniker": "wwwroot\\Instructors\\heba.png",
@@ -445,7 +459,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "0cedece6-7dd1-4b82-be19-205f95d972d1.png - PNG [683x429, 32 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
@@ -457,7 +471,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "81db68eb-0adb-4e65-ba31-9879fb67bcd1.png - PNG [369x136, 8 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
@@ -469,7 +483,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "uiux1.jpg - Bitmap [480x270, 24 bit, JPG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux1.jpg",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\uiux1.jpg",
@@ -481,7 +495,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "backend1.jpg - Bitmap [1880x1253, 24 bit, JPG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend1.jpg",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\backend1.jpg",
@@ -493,7 +507,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "frontend5.jpg - Bitmap [1880x1253, 24 bit, JPG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend5.jpg",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\frontend5.jpg",
@@ -505,7 +519,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "backend2.jpg - Bitmap [1880x1253, 24 bit, JPG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend2.jpg",
               "RelativeDocumentMoniker": "wwwroot\\Courses\\backend2.jpg",
@@ -517,7 +531,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "mona.png - PNG [800x850, 32 bit, PNG]",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mona.png",
               "RelativeDocumentMoniker": "wwwroot\\Instructors\\mona.png",
@@ -529,7 +543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\MG Magic\\AppData\\Local\\SourceServer\\ae69f40267a208df82210f785f55f68169787d50a2566881ac0ed660a71c2eb2\\ByWay\\Controllers\\AccountController.cs",
               "ToolTip": "C:\\Users\\MG Magic\\AppData\\Local\\SourceServer\\ae69f40267a208df82210f785f55f68169787d50a2566881ac0ed660a71c2eb2\\ByWay\\Controllers\\AccountController.cs [Read Only]",
@@ -540,7 +554,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "EmailService.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Service\\EmailService.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Service\\EmailService.cs",
@@ -552,7 +566,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "UnitOfWork.cs",
               "DocumentMoniker": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\UnitOfWork.cs",
               "RelativeDocumentMoniker": "..\\ByWay.Repository\\UnitOfWork.cs",
