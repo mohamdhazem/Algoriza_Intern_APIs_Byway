@@ -13,9 +13,9 @@ namespace ByWay.Core.Specifications.CourseSpecifications
     {
         public CoursesCountSpecification(CourseDashboardSpecParams specParams) : base(c =>
 
-            (string.IsNullOrEmpty(specParams.Search)) || (c.Name.Contains(specParams.Search)) &&
+            (string.IsNullOrEmpty(specParams.Search) || c.Name.Contains(specParams.Search)) &&
 
-            (!specParams.CategoryId.HasValue) || (c.CategoryId == specParams.CategoryId)
+            (!specParams.CategoryId.HasValue || c.CategoryId == specParams.CategoryId)
         )
         {
             

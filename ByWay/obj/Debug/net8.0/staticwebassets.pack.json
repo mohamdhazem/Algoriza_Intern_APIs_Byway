@@ -1,0 +1,213 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\backend.svg",
+      "PackagePath": "staticwebassets\\Categories\\backend.svg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\frontend.svg",
+      "PackagePath": "staticwebassets\\Categories\\frontend.svg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\fullstack.svg",
+      "PackagePath": "staticwebassets\\Categories\\fullstack.svg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\uiux.svg",
+      "PackagePath": "staticwebassets\\Categories\\uiux.svg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
+      "PackagePath": "staticwebassets\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
+      "PackagePath": "staticwebassets\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend1.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend1.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend2.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend2.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend3.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend3.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend4.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend4.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend5.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend5.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend6.jpg",
+      "PackagePath": "staticwebassets\\Courses\\backend6.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
+      "PackagePath": "staticwebassets\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
+      "PackagePath": "staticwebassets\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend1.jpg",
+      "PackagePath": "staticwebassets\\Courses\\frontend1.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend2.jpg",
+      "PackagePath": "staticwebassets\\Courses\\frontend2.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend3.jpg",
+      "PackagePath": "staticwebassets\\Courses\\frontend3.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend4.jpg",
+      "PackagePath": "staticwebassets\\Courses\\frontend4.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend5.jpg",
+      "PackagePath": "staticwebassets\\Courses\\frontend5.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack1.jpg",
+      "PackagePath": "staticwebassets\\Courses\\fullstack1.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack2.jpg",
+      "PackagePath": "staticwebassets\\Courses\\fullstack2.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack3.jpg",
+      "PackagePath": "staticwebassets\\Courses\\fullstack3.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux1.jpg",
+      "PackagePath": "staticwebassets\\Courses\\uiux1.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux2.jpg",
+      "PackagePath": "staticwebassets\\Courses\\uiux2.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux3.jpg",
+      "PackagePath": "staticwebassets\\Courses\\uiux3.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux4.jpg",
+      "PackagePath": "staticwebassets\\Courses\\uiux4.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux5.jpg",
+      "PackagePath": "staticwebassets\\Courses\\uiux5.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ahmed.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\ahmed.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\aya.png",
+      "PackagePath": "staticwebassets\\Instructors\\aya.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\fatma.png",
+      "PackagePath": "staticwebassets\\Instructors\\fatma.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hany.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\hany.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\heba.png",
+      "PackagePath": "staticwebassets\\Instructors\\heba.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hossam.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\hossam.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ibrahim.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\ibrahim.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\karim.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\karim.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\laila.png",
+      "PackagePath": "staticwebassets\\Instructors\\laila.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\marwa.png",
+      "PackagePath": "staticwebassets\\Instructors\\marwa.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mohamed.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\mohamed.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mona.png",
+      "PackagePath": "staticwebassets\\Instructors\\mona.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mostafa.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\mostafa.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nadia.png",
+      "PackagePath": "staticwebassets\\Instructors\\nadia.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nourhan.png",
+      "PackagePath": "staticwebassets\\Instructors\\nourhan.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\omar.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\omar.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\reem.png",
+      "PackagePath": "staticwebassets\\Instructors\\reem.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\sara.png",
+      "PackagePath": "staticwebassets\\Instructors\\sara.png"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\tamer.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\tamer.jpg"
+    },
+    {
+      "Id": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\youssef.jpg",
+      "PackagePath": "staticwebassets\\Instructors\\youssef.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ByWay.APIs.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ByWay.APIs.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ByWay.APIs.props",
+      "PackagePath": "build\\ByWay.APIs.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ByWay.APIs.props",
+      "PackagePath": "buildMultiTargeting\\ByWay.APIs.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ByWay.APIs.props",
+      "PackagePath": "buildTransitive\\ByWay.APIs.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

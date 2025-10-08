@@ -13,6 +13,6 @@ namespace ByWay.APIs.DTOs.CourseDtos
         public int LecturesNumber { get; set; }
 
         [Required(ErrorMessage = "Content time is required")]
-        public TimeSpan Time { get; set; }
+        public int Time { get; set; }
     }
 }

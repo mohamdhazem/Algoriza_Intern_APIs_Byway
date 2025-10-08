@@ -91,7 +91,6 @@ namespace ByWay.APIs.Controllers
 
 
         [HttpGet("Top")]
-        //[Authorize(Roles = nameof(RolesConstants.User))]
         public async Task<ActionResult<TopInstructorsDto>> GetTopInstructors()
         {
             // Generate Specification object

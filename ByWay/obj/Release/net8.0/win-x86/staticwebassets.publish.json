@@ -1,0 +1,4863 @@
+{
+  "Version": 1,
+  "Hash": "exdvUUJsDpnF4pvq/T39u05KZ1lL5kPE6C4gdnRoPAQ=",
+  "Source": "ByWay.APIs",
+  "BasePath": "_content/ByWay.APIs",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ByWay.APIs\\wwwroot",
+      "Source": "ByWay.APIs",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\backend.svg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Categories/backend#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4dof5o2dmr",
+      "Integrity": "GA7U21jMAZwxxRFfZ4yE1UwwzTEupPt3BLjx1dLyLOc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Categories\\backend.svg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\frontend.svg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Categories/frontend#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "53tvswrxw1",
+      "Integrity": "/062UF3FdH6EtWNM5CneGTKpocE2lRSJ5Dgzez5P/mg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Categories\\frontend.svg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\fullstack.svg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Categories/fullstack#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "htdn48zp2w",
+      "Integrity": "tblB4D+q+LIRd+vIf4xz/Ug7AAKbqYIK7IiKQDBN1uk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Categories\\fullstack.svg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\uiux.svg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Categories/uiux#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "evtarhi9cm",
+      "Integrity": "uvRzLPMrw0UwfdW+gPEEXqiGUHAYoK80Ka8PHWN17as=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Categories\\uiux.svg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/0cedece6-7dd1-4b82-be19-205f95d972d1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8scsn7ihnk",
+      "Integrity": "SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/81db68eb-0adb-4e65-ba31-9879fb67bcd1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v402ovo3qp",
+      "Integrity": "0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend1.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend1.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend2.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend2.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend3.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend3.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend4.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend4.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend5.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend5.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend6.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/backend6#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\backend6.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/bf4c11d4-61b4-4f64-92e0-5715ff801fd6#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v402ovo3qp",
+      "Integrity": "0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/cc383a72-6330-4253-a1b5-a5206c129fd3#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8scsn7ihnk",
+      "Integrity": "SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend1.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/frontend1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\frontend1.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend2.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/frontend2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\frontend2.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend3.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/frontend3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\frontend3.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend4.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/frontend4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\frontend4.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend5.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/frontend5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\frontend5.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack1.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/fullstack1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\fullstack1.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack2.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/fullstack2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\fullstack2.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack3.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/fullstack3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwihze1yik",
+      "Integrity": "8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\fullstack3.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux1.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/uiux1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rxssuh41rp",
+      "Integrity": "f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\uiux1.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux2.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/uiux2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rxssuh41rp",
+      "Integrity": "f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\uiux2.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux3.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/uiux3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rxssuh41rp",
+      "Integrity": "f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\uiux3.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux4.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/uiux4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rxssuh41rp",
+      "Integrity": "f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\uiux4.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux5.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Courses/uiux5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rxssuh41rp",
+      "Integrity": "f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Courses\\uiux5.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ahmed.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/ahmed#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\ahmed.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\aya.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/aya#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\aya.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\fatma.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/fatma#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\fatma.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hany.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/hany#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\hany.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\heba.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/heba#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\heba.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hossam.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/hossam#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\hossam.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ibrahim.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/ibrahim#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\ibrahim.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\karim.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/karim#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\karim.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\laila.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/laila#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\laila.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\marwa.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/marwa#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\marwa.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mohamed.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/mohamed#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\mohamed.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mona.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/mona#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\mona.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mostafa.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/mostafa#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\mostafa.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nadia.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/nadia#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\nadia.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nourhan.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/nourhan#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\nourhan.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\omar.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/omar#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\omar.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\reem.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/reem#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\reem.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\sara.png",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/sara#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxv00ae4sy",
+      "Integrity": "Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\sara.png"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\tamer.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/tamer#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\tamer.jpg"
+    },
+    {
+      "Identity": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\youssef.jpg",
+      "SourceId": "ByWay.APIs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\",
+      "BasePath": "_content/ByWay.APIs",
+      "RelativePath": "Instructors/youssef#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hzudz5p9dv",
+      "Integrity": "HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Instructors\\youssef.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Categories/backend.4dof5o2dmr.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\backend.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "813"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GA7U21jMAZwxxRFfZ4yE1UwwzTEupPt3BLjx1dLyLOc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:41:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4dof5o2dmr"
+        },
+        {
+          "Name": "label",
+          "Value": "Categories/backend.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GA7U21jMAZwxxRFfZ4yE1UwwzTEupPt3BLjx1dLyLOc="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/backend.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\backend.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "813"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GA7U21jMAZwxxRFfZ4yE1UwwzTEupPt3BLjx1dLyLOc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:41:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GA7U21jMAZwxxRFfZ4yE1UwwzTEupPt3BLjx1dLyLOc="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/frontend.53tvswrxw1.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\frontend.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/062UF3FdH6EtWNM5CneGTKpocE2lRSJ5Dgzez5P/mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:42:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "53tvswrxw1"
+        },
+        {
+          "Name": "label",
+          "Value": "Categories/frontend.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/062UF3FdH6EtWNM5CneGTKpocE2lRSJ5Dgzez5P/mg="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/frontend.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\frontend.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/062UF3FdH6EtWNM5CneGTKpocE2lRSJ5Dgzez5P/mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:42:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/062UF3FdH6EtWNM5CneGTKpocE2lRSJ5Dgzez5P/mg="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/fullstack.htdn48zp2w.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\fullstack.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2090"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tblB4D+q+LIRd+vIf4xz/Ug7AAKbqYIK7IiKQDBN1uk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:41:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "htdn48zp2w"
+        },
+        {
+          "Name": "label",
+          "Value": "Categories/fullstack.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tblB4D+q+LIRd+vIf4xz/Ug7AAKbqYIK7IiKQDBN1uk="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/fullstack.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\fullstack.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2090"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tblB4D+q+LIRd+vIf4xz/Ug7AAKbqYIK7IiKQDBN1uk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:41:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tblB4D+q+LIRd+vIf4xz/Ug7AAKbqYIK7IiKQDBN1uk="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/uiux.evtarhi9cm.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\uiux.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uvRzLPMrw0UwfdW+gPEEXqiGUHAYoK80Ka8PHWN17as=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:43:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evtarhi9cm"
+        },
+        {
+          "Name": "label",
+          "Value": "Categories/uiux.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uvRzLPMrw0UwfdW+gPEEXqiGUHAYoK80Ka8PHWN17as="
+        }
+      ]
+    },
+    {
+      "Route": "Categories/uiux.svg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Categories\\uiux.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uvRzLPMrw0UwfdW+gPEEXqiGUHAYoK80Ka8PHWN17as=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 20:43:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uvRzLPMrw0UwfdW+gPEEXqiGUHAYoK80Ka8PHWN17as="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/0cedece6-7dd1-4b82-be19-205f95d972d1.8scsn7ihnk.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "37973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 16:23:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8scsn7ihnk"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/0cedece6-7dd1-4b82-be19-205f95d972d1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/0cedece6-7dd1-4b82-be19-205f95d972d1.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\0cedece6-7dd1-4b82-be19-205f95d972d1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "37973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 16:23:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9770"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 26 Sep 2025 04:10:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/81db68eb-0adb-4e65-ba31-9879fb67bcd1.v402ovo3qp.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\81db68eb-0adb-4e65-ba31-9879fb67bcd1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9770"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 26 Sep 2025 04:10:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v402ovo3qp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/81db68eb-0adb-4e65-ba31-9879fb67bcd1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend1.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend1.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend2.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend2.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend3.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend3.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend4.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend4.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend5.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend5.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend6.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/backend6.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/backend6.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\backend6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9770"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 26 Sep 2025 02:38:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/bf4c11d4-61b4-4f64-92e0-5715ff801fd6.v402ovo3qp.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9770"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 26 Sep 2025 02:38:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v402ovo3qp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/bf4c11d4-61b4-4f64-92e0-5715ff801fd6.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0V7782R66xTuhKGYcxGGi0Acg36Pk3Y0wIPfUJgH5ec="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/cc383a72-6330-4253-a1b5-a5206c129fd3.8scsn7ihnk.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "37973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 16:23:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8scsn7ihnk"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/cc383a72-6330-4253-a1b5-a5206c129fd3.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/cc383a72-6330-4253-a1b5-a5206c129fd3.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\cc383a72-6330-4253-a1b5-a5206c129fd3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "37973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 16:23:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SH2LE0KooKL5hefoqQyUlkqbfWCG9vnq5zkyoCIlGu8="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend1.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/frontend1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend1.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend2.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/frontend2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend2.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend3.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/frontend3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend3.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend4.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/frontend4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend4.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend5.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/frontend5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/frontend5.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\frontend5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack1.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/fullstack1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack1.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack2.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/fullstack2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack2.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack3.gwihze1yik.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwihze1yik"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/fullstack3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/fullstack3.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\fullstack3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "184485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 21:03:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8ATYemccF7oAO04P10BPTerCJhdudPcSNyHItZs0eaI="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux1.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux1.rxssuh41rp.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rxssuh41rp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/uiux1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux2.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux2.rxssuh41rp.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rxssuh41rp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/uiux2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux3.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux3.rxssuh41rp.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rxssuh41rp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/uiux3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux4.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux4.rxssuh41rp.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rxssuh41rp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/uiux4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux5.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Courses/uiux5.rxssuh41rp.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Courses\\uiux5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:52:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rxssuh41rp"
+        },
+        {
+          "Name": "label",
+          "Value": "Courses/uiux5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f8PjdDkArA8P/17uEL0m79Abk+eK/tFXdQeeORiqcMg="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/ahmed.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ahmed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/ahmed.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/ahmed.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ahmed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/aya.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\aya.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/aya.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\aya.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/aya.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/fatma.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\fatma.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/fatma.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\fatma.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/fatma.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/hany.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hany.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/hany.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/hany.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hany.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/heba.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\heba.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/heba.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\heba.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/heba.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/hossam.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hossam.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/hossam.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/hossam.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\hossam.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/ibrahim.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ibrahim.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/ibrahim.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/ibrahim.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\ibrahim.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/karim.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\karim.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/karim.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/karim.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\karim.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/laila.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\laila.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/laila.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\laila.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/laila.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/marwa.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\marwa.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/marwa.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\marwa.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/marwa.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mohamed.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mohamed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/mohamed.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mohamed.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mohamed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mona.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mona.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mona.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mona.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/mona.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mostafa.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mostafa.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/mostafa.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/mostafa.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\mostafa.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/nadia.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nadia.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/nadia.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nadia.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/nadia.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/nourhan.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nourhan.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/nourhan.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\nourhan.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/nourhan.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/omar.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\omar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/omar.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/omar.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\omar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/reem.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\reem.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/reem.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\reem.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/reem.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/sara.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\sara.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/sara.yxv00ae4sy.png",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\sara.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "554219"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 02:25:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxv00ae4sy"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/sara.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Sha1golAhES/ZNQiQ0a/lcYwM2FlTv5pvw9Jd4PvKxk="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/tamer.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\tamer.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/tamer.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/tamer.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\tamer.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/youssef.hzudz5p9dv.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\youssef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hzudz5p9dv"
+        },
+        {
+          "Name": "label",
+          "Value": "Instructors/youssef.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    },
+    {
+      "Route": "Instructors/youssef.jpg",
+      "AssetFile": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay\\wwwroot\\Instructors\\youssef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "161137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Oct 2025 17:37:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HeVB745NvHp7+hNEctd3loXWWebToQbUx/DXK0S7uVs="
+        }
+      ]
+    }
+  ]
+}

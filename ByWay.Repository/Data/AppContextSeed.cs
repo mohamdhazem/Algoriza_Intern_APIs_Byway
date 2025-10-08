@@ -13,9 +13,11 @@ namespace ByWay.Repository.Data
     {
         public static async Task SeedAsync(ApplicationContext context)
         {
+            string basePath = Path.Combine(AppContext.BaseDirectory, "Data", "SeedingFiles");
+
             if (context.Instructors.Count() == 0)
             {
-                var instructorsData = File.ReadAllText("../ByWay.Repository/Data/SeedingFiles/Instructors.json");
+                var instructorsData = File.ReadAllText(Path.Combine(basePath, "Instructors.json"));
                 var instructors = JsonSerializer.Deserialize<List<Instructor>>(instructorsData);
 
                 if (instructors?.Count > 0)
@@ -27,7 +29,7 @@ namespace ByWay.Repository.Data
 
             if (context.Categories.Count() == 0)
             {
-                var categoriesData = File.ReadAllText("../ByWay.Repository/Data/SeedingFiles/Categories.json");
+                var categoriesData = File.ReadAllText(Path.Combine(basePath, "Categories.json"));
                 var categories = JsonSerializer.Deserialize<List<Category>>(categoriesData);
 
                 if (categories?.Count > 0)
@@ -39,7 +41,7 @@ namespace ByWay.Repository.Data
 
             if (context.Courses.Count() == 0)
             {
-                var coursesData = File.ReadAllText("../ByWay.Repository/Data/SeedingFiles/Courses.json");
+                var coursesData = File.ReadAllText(Path.Combine(basePath, "Courses.json"));
                 var courses = JsonSerializer.Deserialize<List<Course>>(coursesData);
 
                 if (courses?.Count > 0)

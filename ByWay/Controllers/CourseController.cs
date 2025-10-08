@@ -92,7 +92,6 @@ namespace ByWay.APIs.Controllers
 
         // For User
         [HttpGet("ForUser")]
-        //[Authorize(Roles = nameof(RolesConstants.User))]
         public async Task<ActionResult<Pagination<CourseCardDto>>> GetAll([FromQuery] CourseForUserSpecParams courseSpecParams)
         {
             var spec = new CourseForUserSpecifications(courseSpecParams);
@@ -122,7 +121,6 @@ namespace ByWay.APIs.Controllers
 
         // For User
         [HttpGet("Top")]
-        //[Authorize(Roles = nameof(RolesConstants.User))]
         public async Task<ActionResult<IReadOnlyList<CourseCardDto>>> GetTopCourses()
         {
             var spec = new TopCoursesSpecification();
@@ -145,7 +143,6 @@ namespace ByWay.APIs.Controllers
 
         // For User
         [HttpGet("Details/{id:int}")]
-        //[Authorize(Roles = nameof(RolesConstants.User))]
         public async Task<ActionResult<CourseDetailsWithRelatedDto>> GetCourseDetails(int id)
         {
             var courseDetailsSpecs = new CourseDetailsSpecifications(id);

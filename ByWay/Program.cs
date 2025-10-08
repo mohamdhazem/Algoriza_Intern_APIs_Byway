@@ -7,6 +7,7 @@ using ByWay.Repository;
 using ByWay.Repository.Data;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Serilog;
 
 namespace ByWay
 {
@@ -14,7 +15,16 @@ namespace ByWay
     {
         public static async Task Main(string[] args)
         {
+            #region Logging
+            Log.Logger = new LoggerConfiguration()
+                .WriteTo.Console()
+                .WriteTo.File(Path.Combine(AppContext.BaseDirectory, "Logs", "app.log"), rollingInterval: RollingInterval.Day)
+                .CreateLogger();
+            #endregion
+
             var builder = WebApplication.CreateBuilder(args);
+
+            builder.Host.UseSerilog();
 
             // Add services to the container.
 
@@ -33,11 +43,16 @@ namespace ByWay
 
             var app = builder.Build();
 
-            // Make Scope to Ask Clr Explicitly
             using (var scope = app.Services.CreateScope())
             {
                 var services = scope.ServiceProvider;
+
+                // Seed Roles and Admin
+                await SeedRoles.InitializeAsync(services);
+
                 var context = services.GetRequiredService<ApplicationContext>();
+
+                // Seed JSON data
                 await context.Database.MigrateAsync();
                 await AppContextSeed.SeedAsync(context);
             }
@@ -47,11 +62,8 @@ namespace ByWay
             app.UseMiddleware<ExceptionMiddleware>();
 
             // Configure the HTTP request pipeline.
-            if (app.Environment.IsDevelopment())
-            {
-                app.UseSwagger();
-                app.UseSwaggerUI();
-            }
+            app.UseSwagger();
+            app.UseSwaggerUI();
 
             app.UseStaticFiles();
 

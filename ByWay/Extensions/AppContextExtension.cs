@@ -11,13 +11,21 @@ namespace ByWay.APIs.Extensions
         {
             services.AddIdentity<AppUser, IdentityRole>(options =>
             {
-
+                options.Password.RequireDigit = false;
+                options.Password.RequireLowercase = false;
+                options.Password.RequireUppercase = false;
+                options.Password.RequireNonAlphanumeric = false;
+                options.Password.RequiredLength = 1;
             })
             .AddEntityFrameworkStores<ApplicationContext>();
 
             services.AddDbContext<ApplicationContext>(opt =>
             {
-                opt.UseSqlServer("Data Source=DESKTOP-OAELT5J;Initial Catalog=ByWay.APIs;Integrated Security=True;Encrypt=False;Trust Server Certificate=True");
+                // Local
+                //opt.UseSqlServer(configuration.GetConnectionString("DefaultConnection"));
+
+                // Deployment
+                opt.UseSqlServer(configuration["ConnectionStrings:DeploymentConnection"]);
             });
 
             return services;

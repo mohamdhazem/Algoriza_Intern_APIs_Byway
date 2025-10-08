@@ -1,6 +1,7 @@
 ﻿using System.Security.Claims;
 using ByWay.APIs.DTOs.AccountDtos;
 using ByWay.APIs.ErrorHandling;
+using ByWay.Core;
 using ByWay.Core.Constants;
 using ByWay.Core.Entities.Identity;
 using ByWay.Core.Services.Contracts;
@@ -18,6 +19,8 @@ namespace ByWay.APIs.Controllers
     {
         private readonly UserManager<AppUser> _userManager;
         private readonly SignInManager<AppUser> _signInManager;
+        private readonly IUnitOfWork _unitOfWork;
+        private readonly IConfiguration _configuration;
         private readonly RoleManager<IdentityRole> _roleManager;
         private readonly IAuthService _authenticationService;
         private readonly IEmailService _emailService;
@@ -25,51 +28,18 @@ namespace ByWay.APIs.Controllers
         public AccountController(UserManager<AppUser> userManager,
                                 SignInManager<AppUser> signInManager,
                                  RoleManager<IdentityRole> roleManager,
+                                IUnitOfWork unitOfWork,
+                                IConfiguration configuration,
                                  IAuthService authenticationService,
                                  IEmailService emailService)
         {
             _userManager = userManager;
             _signInManager = signInManager;
+            _unitOfWork = unitOfWork;
+            _configuration = configuration;
             _roleManager = roleManager;
             _authenticationService = authenticationService;
             _emailService = emailService;
-        }
-
-        [HttpPost("AdminRegister")]
-        public async Task<ActionResult<AdminToReturnDto>> AdminRegister(AdminRegisterDto registerDto)
-        {
-            if (registerDto == null)
-                return NotFound(new ApiResponse(StatusCodes.Status404NotFound));
-
-            var userEmailIsExist = await _userManager.FindByEmailAsync(registerDto.Email);
-            if (userEmailIsExist != null)
-                return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest, "Email is already Exist"));
-
-            AppUser user = new AppUser
-            {
-                Email = registerDto.Email,
-                UserName = registerDto.Email.Split("@")[0]
-            };
-
-            var result = await _userManager.CreateAsync(user, registerDto.Password);
-            if (result.Succeeded == false)
-                return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest));
-
-            if (!await _roleManager.RoleExistsAsync(RolesConstants.Admin))
-            {
-                await _roleManager.CreateAsync(new IdentityRole(RolesConstants.Admin));
-            }
-
-            var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.Admin);
-            if (roleResult.Succeeded == false)
-                return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest));
-
-            string token = await _authenticationService.GenerateToken(user);
-
-            return new AdminToReturnDto
-            {
-                Token = token
-            };
         }
 
         [HttpPost("AdminLogin")]
@@ -113,23 +83,43 @@ namespace ByWay.APIs.Controllers
                 UserName = registerDto.UserName
             };
 
-            var result = await _userManager.CreateAsync(user, registerDto.Password);
-            if (result.Succeeded == false)
-                return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest,"User Name Is Already Exist"));
-
-            if (!await _roleManager.RoleExistsAsync(RolesConstants.User))
+            var transaction = await _unitOfWork.BeginTransactionAsync();
+            try
             {
-                await _roleManager.CreateAsync(new IdentityRole(RolesConstants.User));
+                var result = await _userManager.CreateAsync(user, registerDto.Password);
+                if (result.Succeeded == false)
+                    return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest, "User Name Is Already Exist"));
+
+                if (!await _roleManager.RoleExistsAsync(RolesConstants.User))
+                {
+                    await _roleManager.CreateAsync(new IdentityRole(RolesConstants.User));
+                }
+
+                var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.User);
+                if (roleResult.Succeeded == false)
+                    throw new Exception($"User creation failed");
+
+                await transaction.CommitAsync();
             }
-
-            var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.User);
-            if (roleResult.Succeeded == false)
-                return BadRequest(new ApiResponse(StatusCodes.Status400BadRequest));
-
+            catch (Exception)
+            {
+                await transaction.RollbackAsync();
+            }
+            
             string token = await _authenticationService.GenerateToken(user);
 
-            // Send Email
-            await _emailService.SendEmailAsync(user.Email, $"🎉 Welcome aboard, {registerDto.FirstName}!", $"🎓 Your learning journey starts here. Let’s grow your skills together!");
+            try
+            {
+                await _emailService.SendEmailAsync(
+                    user.Email,
+                    $"🎉 Welcome aboard, {registerDto.FirstName}!",
+                    $"🎓 Your learning journey starts here. Let’s grow your skills together!"
+                );
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Failed to send email to {user.Email}: {ex.Message}");
+            }
 
             return new UserToReturnDto
             {
@@ -177,7 +167,7 @@ namespace ByWay.APIs.Controllers
         {
             var info = await _signInManager.GetExternalLoginInfoAsync();
             if (info == null)
-                return Redirect("/login-failed");
+                return Redirect($"{_configuration["FrontUrl"]}/google-failed-login");
 
             // Sign in the user with this external login provider if the user already has a login
             var result = await _signInManager.ExternalLoginSignInAsync(info.LoginProvider, info.ProviderKey, false);
@@ -189,17 +179,52 @@ namespace ByWay.APIs.Controllers
             }
             else
             {
-                // If the user does not have an account, create one
                 var email = info.Principal.FindFirstValue(ClaimTypes.Email);
                 var name = info.Principal.FindFirstValue(ClaimTypes.Name);
 
+                // If the user does not have an account, create one
                 user = await _userManager.FindByEmailAsync(email);
                 if (user == null)
                 {
-                    user = new AppUser { UserName = email, Email = email, FullName = name };
-                    await _userManager.CreateAsync(user);
-                    await _userManager.AddLoginAsync(user, info);
-                    await _userManager.AddToRoleAsync(user, RolesConstants.User);
+                    var transaction = await _unitOfWork.BeginTransactionAsync();
+                    try
+                    {
+                        user = new AppUser { UserName = email, Email = email, FullName = name };
+
+                        // Create user
+                        var createResult = await _userManager.CreateAsync(user);
+                        if (!createResult.Succeeded)
+                            throw new Exception($"User creation failed");
+
+                        // Add external login
+                        var loginResult = await _userManager.AddLoginAsync(user, info);
+                        if (!loginResult.Succeeded)
+                            throw new Exception($"Adding external login failed");
+
+                        // Add to role
+                        var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.User);
+                        if (!roleResult.Succeeded)
+                            throw new Exception($"Assigning role failed");
+
+                        await transaction.CommitAsync();
+                    }
+                    catch (Exception)
+                    {
+                        await transaction.RollbackAsync();
+                    }
+
+                    try
+                    {
+                        await _emailService.SendEmailAsync(
+                            user.Email,
+                            $"🎉 Welcome aboard, {user.FullName?.Split(" ")[0]}!",
+                            $"🎓 Your learning journey starts here. Let’s grow your skills together!"
+                        );
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"Failed to send email to {user.Email}: {ex.Message}");
+                    }
                 }
             }
 
@@ -207,7 +232,7 @@ namespace ByWay.APIs.Controllers
             var token = await _authenticationService.GenerateToken(user);
 
             // Here you can redirect with token
-            return Redirect($"http://localhost:5173/auth-callback#token={token}");
+            return Redirect($"{_configuration["FrontUrl"]}/auth-callback#token={token}");
         }
 
 
@@ -225,7 +250,7 @@ namespace ByWay.APIs.Controllers
         {
             var info = await _signInManager.GetExternalLoginInfoAsync();
             if (info == null)
-                return Redirect("/login-failed");
+                return Redirect($"{_configuration["FrontUrl"]}/microsoft-failed-login");
 
             // Sign in the user with this external login provider if the user already has a login
             var result = await _signInManager.ExternalLoginSignInAsync(info.LoginProvider, info.ProviderKey, false);
@@ -237,25 +262,62 @@ namespace ByWay.APIs.Controllers
             }
             else
             {
-                // If the user does not have an account, create one
                 var email = info.Principal.FindFirstValue(ClaimTypes.Email);
                 var name = info.Principal.FindFirstValue(ClaimTypes.Name);
 
                 user = await _userManager.FindByEmailAsync(email);
+
+                // If the user does not have an account, create one
                 if (user == null)
                 {
-                    user = new AppUser { UserName = email, Email = email, FullName = name };
-                    await _userManager.CreateAsync(user);
-                    await _userManager.AddLoginAsync(user, info);
-                    await _userManager.AddToRoleAsync(user, RolesConstants.User);
+                    var transaction = await _unitOfWork.BeginTransactionAsync();
+                    try
+                    {
+                        user = new AppUser { UserName = email, Email = email, FullName = name };
+
+                        // Create user
+                        var createResult = await _userManager.CreateAsync(user);
+                        if (!createResult.Succeeded)
+                            throw new Exception($"User creation failed");
+
+                        // Add external login
+                        var loginResult = await _userManager.AddLoginAsync(user, info);
+                        if (!loginResult.Succeeded)
+                            throw new Exception($"Adding external login failed");
+
+                        // Add to role
+                        var roleResult = await _userManager.AddToRoleAsync(user, RolesConstants.User);
+                        if (!roleResult.Succeeded)
+                            throw new Exception($"Assigning role failed");
+
+                        await transaction.CommitAsync();
+                    }
+                    catch (Exception)
+                    {
+                        await transaction.RollbackAsync();
+                    }
+
+                    try
+                    {
+                        await _emailService.SendEmailAsync(
+                            user.Email,
+                            $"🎉 Welcome aboard, {user.FullName?.Split(" ")[0]}!",
+                            $"🎓 Your learning journey starts here. Let’s grow your skills together!"
+                        );
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"Failed to send email to {user.Email}: {ex.Message}");
+                    }
                 }
+
             }
 
             // Issue JWT from your service
             var token = await _authenticationService.GenerateToken(user);
 
             // Here you can redirect with token
-            return Redirect($"http://localhost:5173/auth-callback#token={token}");
+            return Redirect($"{_configuration["FrontUrl"]}/auth-callback#token={token}");
         }
 
     }

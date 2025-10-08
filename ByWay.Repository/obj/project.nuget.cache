@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "6XT8aKuP8zg=",
+  "dgSpecHash": "67Yp+agqmxI=",
   "success": true,
-  "projectFilePath": "D:\\Algoriza_Internship\\Final_Project\\Byway_API\\ByWay.Repository\\ByWay.Repository.csproj",
+  "projectFilePath": "D:\\Algoriza_Internship\\Final_Project\\Byway_APIs\\ByWay.Repository\\ByWay.Repository.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MG Magic\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\MG Magic\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

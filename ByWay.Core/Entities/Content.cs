@@ -11,7 +11,7 @@ namespace ByWay.Core.Entities
     {
         public string Name { get; set; }
         public int LecturesNumber { get; set; }
-        public TimeSpan Time { get; set; }
+        public int Time { get; set; }
 
         [ForeignKey("Course")]
         public int CourseId { get; set; }

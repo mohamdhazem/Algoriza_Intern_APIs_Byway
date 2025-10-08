@@ -1,0 +1,13 @@
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\bin\Release\net8.0\ByWay.Core.deps.json
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\bin\Release\net8.0\ByWay.Core.dll
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\bin\Release\net8.0\ByWay.Core.pdb
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.csproj.AssemblyReference.cache
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.AssemblyInfoInputs.cache
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.AssemblyInfo.cs
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.csproj.CoreCompileInputs.cache
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.sourcelink.json
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.dll
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\refint\ByWay.Core.dll
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ByWay.Core.pdb
+D:\Algoriza_Internship\Final_Project\Byway_APIs\ByWay.Core\obj\Release\net8.0\ref\ByWay.Core.dll

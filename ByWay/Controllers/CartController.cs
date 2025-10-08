@@ -197,6 +197,32 @@ namespace ByWay.APIs.Controllers
         }
 
 
+        [HttpGet("IsAddedToCart/{courseId:int}")]
+        [Authorize(Roles = nameof(RolesConstants.User))]
+        public async Task<ActionResult<bool>> CheckCourseIsAddedTOCart(int courseId)
+        {
+            // get current userId
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId == null)
+                return Unauthorized(new ApiResponse(StatusCodes.Status401Unauthorized));
+
+            // get cart id 
+            var cartSpecs = new CartSpecifications(userId);
+            var existingCartFromDb = await _unitOfWork.Repository<Cart>().GetWithSpecAsync(cartSpecs);
+            if (existingCartFromDb == null)
+                return Ok(false);
+
+            // check if course is exist in cart 
+            var checkCourseExistingSpecs = new CheckCourseExistingSpecifications(existingCartFromDb.Id, courseId);
+
+            var existingCourse = await _unitOfWork.Repository<CartCourse>().GetWithSpecAsync(checkCourseExistingSpecs);
+            if (existingCourse != null)
+                return Ok(true);
+
+            return Ok(false);
+        }
+
+
         [HttpDelete("Courses/{courseId:int}")]
         [Authorize(Roles = nameof(RolesConstants.User))]
         public async Task<ActionResult> RemoveCourseFromCart(int courseId)

@@ -4,7 +4,7 @@
         "Rate": 4.8,
         "JobTitle": 1,
         "Description": "Expert in .NET and backend development with 10 years of teaching experience.",
-        "ImageUrl": "instructors/ahmed.png"
+        "ImageUrl": "instructors/ahmed.jpg"
     },
     {
         "Name": "Mona Youssef",
@@ -18,7 +18,7 @@
         "Rate": 4.7,
         "JobTitle": 3,
         "Description": "Fullstack developer specialized in Angular and .NET Core.",
-        "ImageUrl": "instructors/omar.png"
+        "ImageUrl": "instructors/omar.jpg"
     },
     {
         "Name": "Sara Ali",
@@ -32,7 +32,7 @@
         "Rate": 4.9,
         "JobTitle": 1,
         "Description": "Senior backend engineer with expertise in databases and APIs.",
-        "ImageUrl": "instructors/hany.png"
+        "ImageUrl": "instructors/hany.jpg"
     },
     {
         "Name": "Fatma Mahmoud",
@@ -46,7 +46,7 @@
         "Rate": 4.7,
         "JobTitle": 3,
         "Description": "Software architect focusing on cloud-native solutions.",
-        "ImageUrl": "instructors/mohamed.png"
+        "ImageUrl": "instructors/mohamed.jpg"
     },
     {
         "Name": "Nourhan Tarek",
@@ -60,7 +60,7 @@
         "Rate": 4.8,
         "JobTitle": 1,
         "Description": "Database administrator and backend trainer with 8 years’ experience.",
-        "ImageUrl": "instructors/youssef.png"
+        "ImageUrl": "instructors/youssef.jpg"
     },
     {
         "Name": "Laila Mostafa",
@@ -74,7 +74,7 @@
         "Rate": 4.7,
         "JobTitle": 3,
         "Description": "Fullstack developer passionate about DevOps and CI/CD.",
-        "ImageUrl": "instructors/karim.png"
+        "ImageUrl": "instructors/karim.jpg"
     },
     {
         "Name": "Reem Ahmed",
@@ -88,7 +88,7 @@
         "Rate": 4.6,
         "JobTitle": 1,
         "Description": "Backend engineer with a love for teaching SQL and APIs.",
-        "ImageUrl": "instructors/tamer.png"
+        "ImageUrl": "instructors/tamer.jpg"
     },
     {
         "Name": "Heba Samir",
@@ -102,7 +102,7 @@
         "Rate": 4.9,
         "JobTitle": 3,
         "Description": "Senior fullstack engineer with extensive experience in enterprise apps.",
-        "ImageUrl": "instructors/mostafa.png"
+        "ImageUrl": "instructors/mostafa.jpg"
     },
     {
         "Name": "Nadia Rashed",
@@ -116,7 +116,7 @@
         "Rate": 4.6,
         "JobTitle": 1,
         "Description": "Backend trainer with a focus on APIs and .NET performance tuning.",
-        "ImageUrl": "instructors/hossam.png"
+        "ImageUrl": "instructors/hossam.jpg"
     },
     {
         "Name": "Marwa Gamal",
@@ -130,7 +130,7 @@
         "Rate": 4.7,
         "JobTitle": 3,
         "Description": "Fullstack instructor covering MERN stack technologies.",
-        "ImageUrl": "instructors/ibrahim.png"
+        "ImageUrl": "instructors/ibrahim.jpg"
     },
     {
         "Name": "Aya Mohamed",
